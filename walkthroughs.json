@@ -1,0 +1,60 @@
+{
+  "guide": "BinDisc Guide (NCR-86 / NCR-80)",
+  "link": "index.html#walk={id}&sensor={sensor}",
+  "models": [
+    "NCR-86",
+    "NCR-80"
+  ],
+  "walkthroughs": [
+    {
+      "id": "setup",
+      "title": "Guided setup",
+      "kind": "setup",
+      "sensors": [
+        "HART",
+        "MODBUS",
+        "ANALOG"
+      ]
+    },
+    {
+      "id": "echo",
+      "title": "How to View Echo Curve",
+      "kind": "troubleshooting"
+    },
+    {
+      "id": "faster",
+      "title": "How to Get Faster Readings",
+      "kind": "troubleshooting"
+    },
+    {
+      "id": "jumping",
+      "title": "Level Jumping",
+      "kind": "troubleshooting"
+    },
+    {
+      "id": "hart",
+      "title": "Change HART Address",
+      "kind": "troubleshooting"
+    },
+    {
+      "id": "hart-analog",
+      "title": "Set Sensor from HART to 4-20 mA",
+      "kind": "troubleshooting"
+    },
+    {
+      "id": "vessel",
+      "title": "Fix Vessel Height",
+      "kind": "troubleshooting"
+    },
+    {
+      "id": "analog",
+      "title": "4-20 mA settings are incorrect. How to fix",
+      "kind": "troubleshooting"
+    },
+    {
+      "id": "fss",
+      "title": "False signal suppression",
+      "kind": "troubleshooting"
+    }
+  ]
+}
